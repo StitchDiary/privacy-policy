@@ -1,7 +1,7 @@
 # stitchdiary-privacy
 Privacy Policy for StitchDiary (RU/EN)
 
-Политика конфиденциальности приложения StitchDiary.
+Политика конфиденциальности приложения «Вышивальный дневник» (StitchDiary).
 
 ## Файлы
 - `index.html` — выбор языка
